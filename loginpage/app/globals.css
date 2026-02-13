@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+/* fix the autofill theme changer */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  /* Force the background to be dark color (#152127) */
+  -webkit-box-shadow: 0 0 0 1000px #152127 inset !important;
+
+  /* Force the text to be white */
+  -webkit-text-fill-color: white !important;
+
+  /* Force the caret to be white */
+  caret-color: white !important;
+
+  /* The Delay Trick: Tell the browser to take 9999s to switch to the white background */
+  transition: background-color 9999s ease-in-out 0s !important;
+
+  color: white !important;
+}
